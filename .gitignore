@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+# Stockfish binary is fetched by scripts/fetch_stockfish.sh (GPLv3, ~40 MB)
+app/src/main/jniLibs/arm64-v8a/libstockfish.so
