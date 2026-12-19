@@ -44,7 +44,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.core:core-splashscreen:1.0.1")
-    implementation("com.github.bhlangonijr:chesslib:1.3.4")
+    implementation("com.github.bhlangonijr:chesslib:1.3.3")
 
     testImplementation("junit:junit:4.13.2")
 }
